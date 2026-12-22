@@ -1,0 +1,4 @@
+/www/db.php
+/www/stripe_config.php
+/mysql/
+/.env

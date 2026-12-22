@@ -1,0 +1,1579 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+/* =================================
+   NAVIGACIJA
+================================= */
+header {
+    background-color: #07152f;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 165px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight:600;
+}
+
+nav a:hover {
+    color: #f5c400;
+}
+
+.signin-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 34px;
+    padding: 0 16px;
+    margin: 0;
+
+    color: #f5c400 !important;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+
+    border: 1px solid #f5c400;
+    border-radius: 4px;
+
+    box-sizing: border-box;
+    line-height: 1;
+
+    transition: all 0.3s ease;
+}
+
+.signin-btn:hover {
+    background-color: #f5c400;
+    color: #07152f !important;
+}
+
+.cart-nav {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: color .3s;
+}
+
+.cart-nav:hover {
+    color: #f5c400;
+}
+
+.cart-icon {
+    font-size: 20px;
+}
+
+/* =================================
+   HERO
+================================= */
+.hero {
+    height: 800px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    overflow: hidden;
+    color: white;
+    background-color: #07152f;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+    filter: brightness(55%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #e10600;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #b80500;
+}
+
+
+/* ==============================
+   HOME PAGE CONTENT
+============================== */
+
+.featured-section,
+.categories-section {
+    padding: 85px 8%;
+    background: #f4f4f4;
+    color: #07152f;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-subtitle {
+    color: #e10600;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin: 0 0 15px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.section-heading > p:last-child {
+    color: #666;
+    font-size: 16px;
+}
+
+
+/* =================================
+   PRODUKTI
+================================= */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.product-image {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    background: #e5e5e5;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #e10600;
+    color: white;
+    padding: 7px 10px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-category {
+    color: #e10600;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-info h3 {
+    font-size: 19px;
+    margin: 10px 0;
+    color: #07152f;
+}
+
+.product-description {
+    font-size: 13px;
+    color: #777;
+    min-height: 38px;
+    line-height: 1.5;
+}
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: 900;
+    color: #07152f;
+}
+
+.product-button {
+    background: #07152f;
+    color: white;
+    padding: 11px 13px;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.product-button:hover {
+    background: #e10600;
+}
+
+.section-action {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.outline-button {
+    display: inline-block;
+    border: 2px solid #07152f;
+    color: #07152f;
+    padding: 14px 28px;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.outline-button:hover {
+    background: #07152f;
+    color: white;
+}
+
+/* GUMB ZA VSE IZDELKE */
+.merchandise-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+.merchandise-button a {
+    display: inline-block;
+    background: #07152f;
+    color: white;
+    padding: 16px 35px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.merchandise-button a:hover {
+    background: #e10600;
+    transform: translateY(-4px);
+}
+/* TEAM SECTION NA INDEXU */
+
+.team-section {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    background: #07152f;
+    color: white;
+    min-height: 450px;
+}
+
+.team-image {
+    overflow: hidden;
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+}
+
+.team-content {
+    padding: 70px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.team-content h2 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin: 10px 0 20px;
+}
+
+.team-content > p:not(.section-subtitle) {
+    color: #c5cad3;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-content {
+        padding: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .featured-section,
+    .categories-section {
+        padding: 55px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .product-grid,
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        height: 350px;
+    }
+
+    .team-section {
+        grid-template-columns: 1fr;
+    }
+
+    .team-image img {
+        min-height: 280px;
+        max-height: 320px;
+    }
+
+    .team-content {
+        padding: 40px 25px;
+    }
+
+    .team-content h2 {
+        font-size: 34px;
+    }
+
+    .race-banner h2 {
+        font-size: 32px;
+    }
+}
+
+/* =================================
+   SIGNIN
+================================= */
+.signin-container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #07152f;
+    color: white;
+}
+
+.signin-container h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.signin-container p {
+    margin-bottom: 25px;
+    color: #ccc;
+}
+
+.signin-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.signin-container label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.signin-container input {
+    padding: 12px;
+    background: #1a2841;
+    border: 1px solid #07152f;
+    color: white;
+}
+
+.signin-container input:focus {
+    outline: 1px solid #f5c400;
+}
+
+.signin-container button {
+    padding: 13px;
+    margin-top: 10px;
+    background: #f5c400;
+    color: #07152f;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signin-container button:hover {
+    background: white;
+}
+
+
+
+.success-container {
+    min-height: 100vh;
+    background: #07152f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-box {
+    background: #07152f;
+    padding: 45px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+    width: 400px;
+}
+
+.success-icon {
+    color: #f5c400;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.success-box h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.success-box p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.home-btn {
+    display: inline-block;
+    background: #f5c400;
+    color: #07152f;
+    padding: 11px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.home-btn:hover {
+    background: white;
+}
+
+/* =================================
+   FOOTER
+================================= */
+footer {
+    background: #07152f;
+    color: white;
+    padding: 45px 5% 20px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.2fr 1fr;
+    gap: 30px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-logo img {
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    color: #f5c400;
+    font-size: 15px;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.footer-column a {
+    color: #d0d5df;
+    text-decoration: none;
+    font-size: 13px;
+    width: fit-content;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #f5c400;
+    transform: translateX(2px);
+}
+
+.footer-bottom {
+    grid-column: 1 / -1;
+    border-top: 1px solid #293650;
+    padding-top: 18px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #9da9bd;
+    font-size: 10px;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    footer {
+        grid-template-columns: 1fr 1fr;
+        padding: 35px 6% 20px;
+    }
+
+    .footer-logo {
+        grid-column: 1 / -1;
+    }
+
+    .footer-column:last-of-type {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =================================
+   LOGIN PAGE
+================================= */
+
+.login-error {
+    background-color: rgba(225, 6, 0, 0.15);
+    border: 1px solid #e10600;
+    color: #ff7777;
+    padding: 12px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.register-link {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.register-link a {
+    color: #f5c400;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Responsive login */
+
+@media (max-width: 600px) {
+    .signin-container {
+        width: auto;
+        max-width: 400px;
+        margin: 35px 15px;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    header {
+        padding: 20px;
+        flex-wrap: wrap;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
+
+.user-welcome {
+    color: #f5c400;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 5px;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .user-welcome {
+        font-size: 13px;
+    }
+}
+
+/* =================================
+   TEAM HERO
+================================= */
+.team-hero {
+    height: 620px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.team-hero-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.55);
+}
+
+.team-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 8%;
+    color: white;
+}
+
+.team-hero-content p {
+    color: #f5c400;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.team-hero-content h1 {
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 0.95;
+    margin: 20px 0;
+    font-weight: 900;
+}
+
+.team-hero-content span {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   OPIS EKIPE
+================================= */
+
+.team-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #07152f;
+    color: white;
+    min-height: 550px;
+}
+
+.team-intro-text {
+    padding: 80px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.team-label {
+    color: #f5c400;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.team-intro-text h2 {
+    font-size: 48px;
+    line-height: 1;
+    margin: 15px 0 25px;
+}
+
+.team-intro-text > p:not(.team-label) {
+    color: #c4cbd7;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.team-intro-image {
+    overflow: hidden;
+}
+
+.team-intro-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 550px;
+    object-fit: cover;
+}
+
+
+/* =================================
+   LJUDJE V EKIPI
+================================= */
+
+.team-people {
+    padding: 90px 8%;
+    background: #f3f3f3;
+    color: #07152f;
+}
+
+.team-section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.team-section-heading h2 {
+    font-size: 40px;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.team-section-heading > p:last-child {
+    color: #777;
+    font-size: 15px;
+}
+
+.team-people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.team-person-card {
+    background: white;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.team-person-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.team-person-image {
+    height: 300px;
+    overflow: hidden;
+    background: #07152f;
+}
+
+.team-person-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.team-person-card:hover img {
+    transform: scale(1.06);
+}
+
+.team-person-info {
+    padding: 28px;
+}
+
+.team-person-info span {
+    color: #e10600;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.team-person-info h3 {
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.team-person-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   O EKIPI
+================================= */
+
+.team-philosophy {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    background: #07152f;
+    color: white;
+    min-height: 520px;
+}
+
+.team-philosophy-image {
+    overflow: hidden;
+}
+
+.team-philosophy-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+    object-fit: cover;
+}
+
+.team-philosophy-content {
+    padding: 75px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.team-philosophy-content h2 {
+    font-size: 48px;
+    line-height: 1;
+    margin: 15px 0 25px;
+}
+
+.team-philosophy-content > p:not(.team-label) {
+    color: #c4cbd7;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.team-shop-button {
+    display: inline-block;
+    background: #e10600;
+    color: white;
+    padding: 16px 22px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.team-shop-button:hover {
+    background: #b80500;
+}
+
+/* =================================
+   TEAM BANNER
+================================= */
+.team-final-banner {
+    background:
+        linear-gradient(rgba(7,21,47,0.85),
+                        rgba(7,21,47,0.9)),
+        url("slike/hero.jpg") center/cover no-repeat;
+
+    padding: 90px 20px;
+    text-align: center;
+    color: white;
+    border-top: 4px solid #e10600;
+}
+
+.team-final-banner p {
+    color: #f5c400;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.team-final-banner h2 {
+    font-size: 52px;
+    margin: 15px 0;
+}
+
+.team-final-banner span {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #ddd;
+}
+
+.team-final-banner a {
+    display: table;
+    margin: 30px auto 0;
+    padding: 15px 28px;
+    background: #e10600;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.team-final-banner a:hover {
+    background: #b80500;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .team-intro,
+    .team-philosophy {
+        grid-template-columns: 1fr;
+    }
+
+    .team-intro-image img,
+    .team-philosophy-image img {
+        min-height: 350px;
+        max-height: 450px;
+    }
+
+    .team-people-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .team-hero {
+        height: 450px;
+    }
+
+    .team-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .team-intro-text,
+    .team-philosophy-content {
+        padding: 50px 25px;
+    }
+
+    .team-intro-text h2,
+    .team-philosophy-content h2 {
+        font-size: 38px;
+    }
+
+    .team-people {
+        padding: 60px 20px;
+    }
+
+    .team-section-heading h2 {
+        font-size: 32px;
+    }
+
+    .team-people-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-person-image {
+        height: 260px;
+    }
+
+    .team-final-banner h2 {
+        font-size: 36px;
+    }
+
+    .team-final-banner span {
+        font-size: 11px;
+    }
+
+}
+
+/* =================================
+   MERCH 
+================================= */
+.merch-hero {
+    height: 330px;
+    background: linear-gradient(rgba(7,21,47,.65), rgba(7,21,47,.65)),
+                url("slike/hero.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.merch-hero p {
+    color: #f5c400;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.merch-hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.merch-hero span {
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+/* SHOP SECTION */
+.merch-shop {
+    background: #f5f5f5;
+    padding: 65px 7%;
+}
+
+.merch-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.merch-heading p {
+    color: #e10600;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.merch-heading h2 {
+    color: #07152f;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.merch-heading span {
+    color: #777;
+}
+
+/* FILTERS */
+.merch-filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.merch-filters input,
+.merch-filters select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    background: white;
+    font-size: 14px;
+    min-width: 180px;
+}
+
+.merch-filters button {
+    background: #07152f;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.merch-filters button:hover {
+    background: #e10600;
+}
+
+.reset-filter {
+    display: flex;
+    align-items: center;
+    color: #07152f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.merch-results {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    overflow: hidden;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.12);
+}
+
+.product-image {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-badge {
+    position: absolute;
+    top: 17px;
+    left: 17px;
+    background: #e10600;
+    color: white;
+    padding: 8px 12px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    z-index: 1;
+}
+
+.product-info {
+    padding: 20px 24px 24px;
+}
+
+.product-category {
+    color: #e10600;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.product-info h3 {
+    color: #07152f;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.product-description {
+    color: #888;
+    font-size: 14px;
+    min-height: 35px;
+}
+
+.product-bottom {
+    margin-top: 20px;
+}
+
+.product-bottom strong {
+    color: #07152f;
+    font-size: 23px;
+}
+
+/* NO PRODUCTS */
+.no-products {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.no-products h3 {
+    color: #07152f;
+    font-size: 25px;
+}
+
+.no-products p {
+    color: #777;
+}
+
+.no-products a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #07152f;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* DODAJ V KOSARICO */
+.add-cart {
+    width: 100%;
+    background: #07152f;
+    color: white;
+    border: none;
+    padding: 13px;
+    margin-top: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.add-cart:hover {
+    background: #e10600;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .merch-hero {
+        height: 260px;
+        padding: 20px;
+    }
+
+    .merch-hero h1 {
+        font-size: 30px;
+    }
+
+    .merch-heading h2 {
+        font-size: 30px;
+    }
+
+    .merch-shop {
+        padding: 45px 5%;
+    }
+
+    .merch-filters {
+        flex-direction: column;
+    }
+
+    .merch-filters input,
+    .merch-filters select,
+    .merch-filters button {
+        width: 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 280px;
+    }
+}
+
+/* =================================
+   KOSARICA
+================================= */
+.cart-section {
+    background: #f5f5f5;
+    min-height: 500px;
+    padding: 60px 8%;
+}
+
+.cart-section h1 {
+    text-align: center;
+    color: #07152f;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.cart-item img {
+    width: 140px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.cart-details h3 {
+    color: #07152f;
+    margin-bottom: 10px;
+}
+
+.cart-details p {
+    font-weight: bold;
+}
+
+.cart-details input {
+    width: 65px;
+    padding: 8px;
+    margin-left: 8px;
+}
+
+.cart-details a {
+    display: block;
+    color: #e10600;
+    margin-top: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cart-update,
+.cart-checkout,
+.cart-empty a {
+    display: inline-block;
+    background: #07152f;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.cart-update:hover,
+.cart-checkout:hover,
+.cart-empty a:hover {
+    background: #e10600;
+}
+
+.cart-total {
+    text-align: right;
+    margin-top: 35px;
+    color: #07152f;
+}
+
+.cart-total h2 {
+    margin-bottom: 10px;
+}
+
+.cart-empty {
+    text-align: center;
+    background: white;
+    padding: 60px 20px;
+}
+
+.cart-empty p {
+    color: #777;
+}
+
+@media(max-width: 600px) {
+    .cart-item {
+        gap: 15px;
+        padding: 12px;
+    }
+
+    .cart-item img {
+        width: 100px;
+        height: 110px;
+    }
+
+    .cart-section {
+        padding: 40px 5%;
+    }
+
+    .cart-section h1 {
+        font-size: 26px;
+    }
+}
+
+/* =================================
+   CHECKOUT
+================================= */
+.checkout-section {
+    background: #f5f5f5;
+    min-height: 500px;
+    padding: 60px 8%;
+}
+
+.checkout-section > h1 {
+    text-align: center;
+    color: #07152f;
+    font-size: 38px;
+}
+
+.checkout-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.checkout-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.checkout-products {
+    background: white;
+    padding: 35px;
+}
+
+.checkout-products h2 {
+    color: #07152f;
+    margin-bottom: 25px;
+}
+
+.checkout-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.checkout-item h3 {
+    color: #07152f;
+    font-size: 17px;
+}
+
+.checkout-item p {
+    color: #777;
+    font-size: 14px;
+}
+
+.checkout-item strong {
+    color: #07152f;
+}
+
+.checkout-total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    color: #07152f;
+    font-size: 22px;
+}
+
+.stripe-button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 30px;
+    background: #07152f;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.stripe-button:hover {
+    background: #e10600;
+}
+
+.back-cart {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #07152f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.checkout-error {
+    text-align: center;
+    color: #e10600;
+}
+
+@media(max-width: 600px) {
+    .checkout-section {
+        padding: 40px 5%;
+    }
+
+    .checkout-products {
+        padding: 20px;
+    }
+}
+
+/* =================================
+   REZULTAT PLACILA
+================================= */
+.payment-result {
+    min-height: 450px;
+    background: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.payment-result h1 {
+    color: #07152f;
+    font-size: 36px;
+}
+
+.payment-result p {
+    color: #777;
+    margin: 15px 0 25px;
+}
+
+.payment-result a {
+    background: #07152f;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background .3s;
+}
+
+.payment-result a:hover {
+    background: #e10600;
+}
